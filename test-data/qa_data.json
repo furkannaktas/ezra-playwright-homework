@@ -1,0 +1,41 @@
+{
+  "available": "on",
+  "products": [
+    {
+      "productName": "MRI Scan",
+      "prices": [
+        {
+          "active": true,
+          "baseAmount": 999,
+          "type": "one-time",
+          "allowCoupons": false,
+          "couponDiscount": 0
+        }
+      ]
+    },
+    {
+      "productName": "MRI Scan with Spine",
+      "prices": [
+        {
+          "active": true,
+          "baseAmount": 1699,
+          "type": "one-time",
+          "allowCoupons": false,
+          "couponDiscount": 0
+        }
+      ]
+    },
+    {
+      "productName": "MRI Scan with Skeletal and Neurological Assessment",
+      "prices": [
+        {
+          "active": true,
+          "baseAmount": 3999,
+          "type": "one-time",
+          "allowCoupons": false,
+          "couponDiscount": 0
+        }
+      ]
+    }
+  ]
+}

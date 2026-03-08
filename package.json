@@ -1,0 +1,27 @@
+{
+  "name": "ezra-playwright-homework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js",
+    "test:tag": "npx cucumber-js --tags @ezra01",
+    "test:smoke": "npx cucumber-js --tags @smoke",
+    "Mac-open:report": "open reports/cucumber-report.html",
+    "Windows-open:report": "start reports/cucumber-report.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.9.0",
+    "@playwright/test": "^1.58.2",
+    "ts-node": "^10.9.2"
+  },
+  "devDependencies": {
+    "@types/cucumber": "^6.0.1",
+    "@types/node": "^25.3.4",
+    "dotenv": "^17.3.1",
+    "typescript": "^5.9.3"
+  }
+}
